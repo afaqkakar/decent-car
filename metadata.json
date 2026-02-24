@@ -1,0 +1,8 @@
+{
+  "name": "Decent Cars",
+  "description": "A premium car dealership platform featuring an AI-powered vehicle matchmaker and real-time market insights.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
